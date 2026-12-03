@@ -1,7 +1,7 @@
 
 A Rust implementation of Non-Interactive Schnorr Zero-Knowledge Discrete Logarithm Proof scheme with a Fiat-Shamir transformation.
 
-Example program output:
+Example program output: 
 ```
 Random secret: 0XEF5BEF789DE17759AC2293382D4D2D2DBB5D220F98BF99DF15D9FA61BCC7D778
 Proof computation time: 1 ms
